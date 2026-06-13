@@ -1,7 +1,7 @@
 # Enterprise-Grade Risk Classification Pipeline
 
 An advanced, object-oriented machine learning framework implementing custom Scikit-Learn transformers, group-stratified statistical imputation, and strict zero-data-leakage architectures.
-
+👉 **[Access the Interactive Production Dashboard Here](https://ml-classification-pipeline-prototype.streamlit.app/)**
 ## 📐 Project Architecture & Evolution
 This system logs a 3-phase evolutionary software lifecycle:
 * **Phase 1 (Research Baseline):** Baseline linear modeling and global mean/median inputs.
